@@ -55,19 +55,20 @@ Banco de Portugal Economic Studies.
 
 <div class="research-entry" markdown="1">
 
-### [Temperature anomalies, rainfall duration and road accidents: a nationwide analysis in Portugal](/research/temperature-anomalies-road-accidents/)
+### [How long it rains, more than how much: weather anomalies and road accidents in Portugal](/research/temperature-anomalies-road-accidents/)
 
-Under review at *Transportation Research Part D*.
+Under review at *Weather, Climate and Society*.
 {: .research-entry__meta}
-
-*Suggested citation:* Pandit, Dhruv Akshay and de Castro Neto, Miguel and Marques Rodrigues, Paulo Manuel, Temperature anomalies, rainfall duration and road accidents: a nationwide analysis in Portugal. Available at SSRN: https://ssrn.com/abstract=7550196 or http://dx.doi.org/10.2139/ssrn.7550196
-{: .research-entry__citation}
-
-[SSRN preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7550196){: .btn}
 
 </div>
 
-## Conference Papers
+## Work in Progress
+
+### Do seasonal weather shocks have asymmetric effects on international tourism demand? Evidence from Portugal
+
+Pandit, D. A., Neto, M. D. C., & Rodrigues, P. M. M.
+
+## Conference and Workshop Presentations
 
 <div class="research-entry" markdown="1">
 
@@ -78,4 +79,11 @@ Presented at [Econometric Models of Climate Change (ECMM-X) 2026](https://climat
 
 </div>
 
-## Work in Progress
+<div class="research-entry" markdown="1">
+
+### Do seasonal weather shocks have asymmetric effects on international tourism demand? Evidence from Portugal
+
+Presented at Workshop in Modelling Risk and Uncertainty, Lisbon, Portugal.
+{: .research-entry__meta}
+
+</div>
