@@ -3,6 +3,7 @@ name: Scrape Talk Locations
 on:
   push:
     paths:
+      - '.github/workflows/scrape_talks.yml'
       - 'talks/**'
       - '_talks/**'
       - 'talkmap.ipynb'
@@ -12,12 +13,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v7
 
     - name: Set up Python
-      uses: actions/setup-python@v2
+      uses: actions/setup-python@v7
       with:
-        python-version: '3.9'  # Specify the Python version you need
+        python-version: '3.12'
 
     - name: Install dependencies
       run: |
