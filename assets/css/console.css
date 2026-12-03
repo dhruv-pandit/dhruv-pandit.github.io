@@ -1,18 +1,4 @@
 :root {
-  color-scheme: dark;
-  --page: #080808;
-  --grid-dot: #303030;
-  --surface: #000;
-  --bar: #111;
-  --border: #424242;
-  --text: #fff;
-  --muted: #bbb;
-  --accent: #fff;
-  --error: #ff8080;
-  --mono: Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
-}
-
-:root[data-console-theme='light'] {
   color-scheme: light;
   --page: #fff;
   --grid-dot: #d3d3d3;
@@ -23,6 +9,20 @@
   --muted: #4a4a4a;
   --accent: #0000b8;
   --error: #ae1515;
+  --mono: Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+}
+
+:root[data-console-theme='dark'] {
+  color-scheme: dark;
+  --page: #080808;
+  --grid-dot: #303030;
+  --surface: #000;
+  --bar: #111;
+  --border: #424242;
+  --text: #fff;
+  --muted: #bbb;
+  --accent: #fff;
+  --error: #ff8080;
 }
 
 *, *::before, *::after { box-sizing: border-box; }

@@ -1,3 +1,4 @@
+# Restore the .yml extension to re-enable this optional talk-map workflow.
 name: Scrape Talk Locations
 
 on:
