@@ -1,0 +1,5 @@
+{%- assign publications = site.publications | where_exp: 'item', 'item.published != false' | sort: 'release_date', 'first' | reverse -%}
+{%- assign journal = publications | where: 'category', 'manuscripts' -%}
+{%- assign working = publications | where: 'category', 'working_papers' -%}
+{%- assign progress = site.data.research_progress | sort: 'date', 'first' | reverse -%}
+{%- assign conferences = site.data.talks | sort: 'date' | reverse -%}

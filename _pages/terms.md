@@ -1,7 +1,9 @@
 ---
-permalink: /terms/
+permalink: /old/terms/
 title: "Terms and Privacy Policy"
 modified: 2016-06-06
+redirect_from:
+  - /terms/
 ---
 
 {% include base_path %}

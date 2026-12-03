@@ -2,7 +2,15 @@
 title: "Socio-economic sensitivity to weather extremes: A scoping review of European research"
 collection: publications
 category: working_papers
-permalink: /research/weather-extremes-scoping-review/
+release_date: "2026-04-09"
+authors: "Dhruv Akshay Pandit, Miguel de Castro Neto, Paulo M. M. Rodrigues et al."
+outlet: "Under review at Nature Humanities and Social Sciences Communications"
+listing_citation: "Dhruv Akshay Pandit, Miguel de Castro Neto, Paulo M.M Rodrigues et al. Socio-economic sensitivity to weather extremes: A scoping review of European research, 09 April 2026, PREPRINT (Version 1) available at Research Square [https://doi.org/10.21203/rs.3.rs-8612077/v1]"
+link_label: "Preprint link"
+listing_meta: "Under review at *Nature Humanities and Social Sciences Communications*."
+permalink: /old/research/weather-extremes-scoping-review/
+redirect_from:
+  - /research/weather-extremes-scoping-review/
 author_profile: true
 comments: false
 link: "https://www.researchsquare.com/article/rs-8612077/v1"

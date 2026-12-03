@@ -2,13 +2,18 @@
 title: "The regional economic impact of weather shocks: Evidence from Portugal"
 collection: publications
 category: manuscripts
-permalink: /research/weather-shocks-portugal/
+release_date: "2026-09"
+authors: "Dhruv Akshay Pandit, Paulo M. M. Rodrigues, João Seixo"
+outlet: "Journal of Environmental Economics and Management, 140, 103409"
+listing_citation: 'Pandit, Dhruv Akshay, Paulo M. M. Rodrigues, and João Seixo. "The Regional Economic Impact of Weather Shocks: Evidence from Portugal." *Journal of Environmental Economics and Management* 140 (September 2026): 103409. [https://doi.org/10.1016/j.jeem.2026.103409](https://doi.org/10.1016/j.jeem.2026.103409).'
+link_label: "Journal article link"
+permalink: /old/research/weather-shocks-portugal/
+redirect_from:
+  - /research/weather-shocks-portugal/
 author_profile: true
 comments: false
 link: "https://www.sciencedirect.com/science/article/pii/S0095069626001294"
 ---
-
-Authors: Dhruv Akshay Pandit, Paulo M. M. Rodrigues, João Seixo
 
 Published in *Journal of Environmental Economics and Management*, 140, 103409.
 

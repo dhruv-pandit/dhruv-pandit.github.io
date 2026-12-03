@@ -2,7 +2,12 @@
 title: "How long it rains, more than how much: weather anomalies and road accidents in Portugal"
 collection: publications
 category: working_papers
-permalink: /research/temperature-anomalies-road-accidents/
+authors: "Dhruv Akshay Pandit, Miguel de Castro Neto, Paulo M. M. Rodrigues"
+outlet: "Under review at Weather, Climate and Society"
+listing_meta: "Under review at *Weather, Climate and Society*."
+permalink: /old/research/temperature-anomalies-road-accidents/
+redirect_from:
+  - /research/temperature-anomalies-road-accidents/
 author_profile: true
 share: true
 comments: false

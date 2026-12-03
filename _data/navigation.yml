@@ -9,25 +9,25 @@
 
 main:
   - title: "Research"
-    url: /research/
+    url: /old/research/
 
   - title: "Talks"
-    url: /talks/    
+    url: /old/talks/
 
   - title: "Teaching"
-    url: /teaching/    
+    url: /old/teaching/
     
   # - title: "Portfolio"
-  #   url: /portfolio/
+  #   url: /old/portfolio/
         
   # - title: "Blog Posts"
-  #   url: /year-archive/
+  #   url: /old/year-archive/
     
   - title: "CV"
-    url: /cv/
+    url: /old/cv/
     
   # - title: "CV"
-  #   url: /cv-json/
+  #   url: /old/cv-json/
     
   # - title: "Guide"
-  #   url: /markdown/
+  #   url: /old/markdown/

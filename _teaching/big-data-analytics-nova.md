@@ -2,7 +2,9 @@
 title: "Big Data Analytics"
 collection: teaching
 type: "Practical lab courses (2024-2026)"
-permalink: /teaching/big-data-analytics-nova
+permalink: /old/teaching/big-data-analytics-nova/
+redirect_from:
+  - /teaching/big-data-analytics-nova
 venue: "NOVA Information Management School"
 date: 2024-01-01
 location: "Lisbon, Portugal"

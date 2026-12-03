@@ -1,8 +1,10 @@
 ---
 layout: archive
 title: "Sitemap"
-permalink: /sitemap/
+permalink: /old/sitemap/
 author_profile: true
+redirect_from:
+  - /sitemap/
 ---
 
 {% include base_path %}

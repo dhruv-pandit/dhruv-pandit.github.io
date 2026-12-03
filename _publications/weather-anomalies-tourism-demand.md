@@ -2,14 +2,20 @@
 title: "The impacts of weather anomalies on international tourism demand"
 collection: publications
 category: working_papers
-permalink: /research/weather-anomalies-tourism-demand/
+release_date: "2026-07"
+authors: "Dhruv Akshay Pandit, Miguel de Castro Neto, Paulo M. M. Rodrigues"
+outlet: "Banco de Portugal Economic Studies, 12(3), 81–105"
+listing_citation: "Pandit, D. A., Neto, M. D. C., & Rodrigues, P. M. M. (2026). The impacts of weather anomalies on international tourism demand. Banco de Portugal Economic Studies, 12(3), 81-105. https://www.bportugal.pt/sites/default/files/documents/2026-07/RE202611_EN.pdf"
+link_label: "Working paper link"
+listing_meta: "Banco de Portugal Economic Studies."
+permalink: /old/research/weather-anomalies-tourism-demand/
+redirect_from:
+  - /research/weather-anomalies-tourism-demand/
 author_profile: true
 share: true
 comments: false
 link: "https://www.bportugal.pt/en/paper/impacts-weather-anomalies-international-tourism-demand"
 ---
-
-Authors: Dhruv Akshay Pandit, Miguel de Castro Neto, Paulo M. M. Rodrigues
 
 Published in *Banco de Portugal Economic Studies*, 12(3), 81-105.
 

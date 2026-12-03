@@ -1,8 +1,9 @@
 ---
-permalink: /non-menu-page/
+permalink: /old/non-menu-page/
 title: "Page not in menu"
 author_profile: true
 redirect_from: 
+  - /non-menu-page/
   - "/nmp/"
   - "/nmp.html"
 ---

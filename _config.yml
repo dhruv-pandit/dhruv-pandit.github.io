@@ -31,6 +31,9 @@ author:
   employer         : "NOVA IMS"
   uri              : # URL
   email            : "dpandit@novaims.unl.pt" 
+  institution      : "NOVA Information Management School"
+  role             : "PhD Candidate in Information Management"
+  research_role    : "Researcher at NOVA Cidade Urban Analytics Lab"
 
   # Academic websites
   academia         : # URL
@@ -220,16 +223,16 @@ kramdown:
 collections:
   teaching:
     output: true
-    permalink: /:collection/:path/
+    permalink: /old/:collection/:path/
   publications:
     output: true
-    permalink: /:collection/:path/
+    permalink: /old/research/:path/
   portfolio:
     output: false
     permalink: /:collection/:path/
   talks:
     output: true
-    permalink: /:collection/:path/
+    permalink: /old/:collection/:path/
 
 
 # These settings control how pages and collections are included in the site
@@ -338,10 +341,10 @@ whitelist:
 #  - <base_path/my-awesome-category/index.html ~> path: /
 category_archive:
   type: liquid
-  path: /categories/
+  path: /old/categories/
 tag_archive:
   type: liquid
-  path: /tags/
+  path: /old/tags/
 # https://github.com/jekyll/jekyll-archives
 # jekyll-archives:
 #   enabled:

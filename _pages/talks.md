@@ -1,34 +1,19 @@
 ---
 layout: archive
 title: "Talks and presentations"
-permalink: /talks/
+permalink: /old/talks/
 author_profile: true
+redirect_from:
+  - /talks/
 ---
-
-## Workshop in Modelling Risk and Uncertainty
-{: .talk-entry__event}
-
-*Do seasonal weather shocks have asymmetric effects on international tourism demand? Evidence from Portugal*
-{: .talk-entry__title}
-
+{% assign conferences = site.data.talks | sort: 'date' | reverse %}
+{% for talk in conferences %}
+<h2 class="talk-entry__event">{{ talk.event | escape }}</h2>
+<p class="talk-entry__title"><em>{{ talk.title | escape }}</em></p>
 <div class="talk-entry__tags">
-  <span>Workshop</span>
-  <span>November 2026</span>
-  <span>Lisbon, Portugal</span>
+  <span>{{ talk.type | escape }}</span>
+  <span>{{ talk.date | date: '%B %Y' }}</span>
+  <span>{{ talk.location | escape }}</span>
 </div>
-
-[View presentation PDF]({{ site.baseurl }}/files/sbe_workshop.pdf){: target="_blank" rel="noopener noreferrer" }
-
-## Econometric Models of Climate Change (EMCC-X) 2026
-{: .talk-entry__event}
-
-*The impacts of weather anomalies on international tourism demand*
-{: .talk-entry__title}
-
-<div class="talk-entry__tags">
-  <span>Conference</span>
-  <span>August 2026</span>
-  <span>Denmark</span>
-</div>
-
-[View presentation PDF]({{ site.baseurl }}/files/emcc.pdf){: target="_blank" rel="noopener noreferrer" }
+{% if talk.presentation %}<p><a href="{{ talk.presentation | relative_url }}" target="_blank" rel="noopener noreferrer">View presentation PDF</a></p>{% endif %}
+{% endfor %}

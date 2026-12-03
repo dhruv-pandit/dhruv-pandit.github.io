@@ -1,0 +1,84 @@
+---
+layout: console
+permalink: /
+title: "Dhruv Akshay Pandit"
+description: "The interactive academic website of Dhruv Akshay Pandit, PhD candidate in Information Management at NOVA IMS."
+author_profile: false
+---
+{% assign author = site.author %}
+{% assign github_url = author.github | prepend: 'https://github.com/' %}
+{% assign profile_urls = author.googlescholar | append: '|' | append: author.orcid | append: '|' | append: github_url | split: '|' %}
+{% assign profile_labels = 'Google Scholar|ORCID|GitHub' | split: '|' %}
+{% assign cv_url = '/files/CV_DAP.pdf' | relative_url %}
+
+<div class="site-shell">
+  <header class="topbar">
+    <div class="topbar-brand">
+      <span class="terminal-mark" aria-hidden="true">&gt;_</span>
+      <span>Personal console</span>
+    </div>
+    <div class="theme-switch" role="group" aria-label="Color theme" hidden>
+      <button type="button" data-theme="dark" aria-pressed="true">Dark</button>
+      <button type="button" data-theme="light" aria-pressed="false">Light</button>
+    </div>
+  </header>
+
+  <div class="workspace">
+    <main class="pane terminal" aria-label="Interactive console">
+      <div class="pane-bar">
+        <h2 id="results-title">Results</h2>
+      </div>
+      <div class="terminal-results" id="results" role="region" aria-labelledby="results-title" tabindex="0">
+        <div class="welcome" id="welcome">
+          <h1>DHRUV</h1>
+          <p class="tagline">Econometrics <span aria-hidden="true">/</span> Data analysis <span aria-hidden="true">/</span> Data science</p>
+          <p>Welcome to my personal website. Use this interactive console to explore my research, teaching, and talks.</p>
+          <p>Prefer a simpler layout? <a href="{{ '/old/' | relative_url }}">Open the classic site</a>.</p>
+        </div>
+        <div class="transcript" id="transcript" role="log" aria-label="Command history" aria-relevant="additions"></div>
+      </div>
+
+      <div class="command-area" id="command-area" hidden>
+        <div class="command-guide" id="command-guide">
+          <span>Type <code>help</code> for a list of commands.</span>
+          <span class="history-hint"><kbd>↑</kbd> <kbd>↓</kbd> Command history</span>
+        </div>
+        <form class="command-form" id="command-form" autocomplete="off" data-cv-url="{{ cv_url }}">
+          <label class="visually-hidden" for="command">Console command</label>
+          <span class="prompt" aria-hidden="true">@dhruv-pandit/home &gt;</span>
+          <input id="command" name="command" type="text" placeholder="Type a command" autocapitalize="none" spellcheck="false" enterkeyhint="go" aria-describedby="command-guide">
+          <button type="submit" class="run-button">Run<span aria-hidden="true"> ↵</span></button>
+        </form>
+      </div>
+      <noscript><p class="console-noscript">Enable JavaScript to run commands, or <a href="{{ '/old/' | relative_url }}">browse the classic site</a>.</p></noscript>
+    </main>
+
+    <aside class="sidebar" aria-label="Profile and links">
+      <section class="pane">
+        <div class="pane-bar"><h2>Profile</h2></div>
+        <div class="profile-body">
+          <h3>{{ author.name | escape }}</h3>
+          <dl class="profile-fields">
+            <div><dt>Institution</dt><dd>{{ author.institution | escape }}, Universidade NOVA de Lisboa</dd></div>
+            <div><dt>Role</dt><dd>{{ author.role | escape }}<br>{{ author.research_role | escape }}</dd></div>
+            <div><dt>Location</dt><dd>{{ author.location | escape }}</dd></div>
+          </dl>
+        </div>
+      </section>
+      <section class="pane">
+        <div class="pane-bar"><h2>Links <span class="visually-hidden">(open in a new tab)</span></h2></div>
+        <dl class="profile-links">
+          {% for label in profile_labels %}
+          {% assign url = profile_urls[forloop.index0] %}
+          <div>
+            <dt>{{ label }}</dt>
+            <dd><a href="{{ url | escape }}" target="_blank" rel="noopener noreferrer">{{ url | escape }}</a></dd>
+          </div>
+          {% endfor %}
+        </dl>
+      </section>
+    </aside>
+  </div>
+</div>
+
+{% include console-output.html %}

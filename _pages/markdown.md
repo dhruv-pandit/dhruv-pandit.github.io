@@ -1,10 +1,11 @@
 ---
-permalink: /markdown/
+permalink: /old/markdown/
 title: "Markdown"
 author_profile: true
 published: false
 sitemap: false
 redirect_from: 
+  - /markdown/
   - /md/
   - /markdown.html
 ---

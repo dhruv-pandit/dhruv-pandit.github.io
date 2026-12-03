@@ -1,0 +1,103 @@
+{% include research-collections.html %}
+
+<template id="output-help">
+  {% assign commands = 'help|about|research|teaching|conferences|cv|contact|clear' | split: '|' %}
+  {% assign descriptions = 'List commands|About me|Research overview and publication lists|Teaching experience|Conferences and workshops|Open my CV in a new tab|Contact information|Clear the console' | split: '|' %}
+  <dl class="command-list">
+    {% for command in commands %}
+    <div><dt><code>{{ command }}</code></dt><dd>{{ descriptions[forloop.index0] }}</dd></div>
+    {% endfor %}
+  </dl>
+</template>
+
+<template id="output-about">
+  <p>I’m Dhruv! Presently, I’m a PhD candidate in Information Management specialising in econometrics and data science at Universidade NOVA de Lisboa. My research concerns the effects of weather shocks on the socioeconomy of Portugal.</p>
+  <p>I have three years of experience in applied research, from preparing datasets from big data and heterogeneous sources to building econometric models, analysing data, and visualising results. I primarily work in Python and R, and have also worked in Stata and SQL.</p>
+  <p>My research has been published in peer-reviewed journals and released as working papers by the Bank of Portugal. My research interests lie in environmental and climate economics, applied macroeconometrics, and regional economic analysis. In the future, I am also interested in studying how people and firms adapt to the extreme effects of climate change.</p>
+</template>
+
+<template id="output-research">
+  {% assign journal_count = journal | size %}
+  {% assign working_count = working | size %}
+  {% assign progress_count = progress | size %}
+  {% assign conference_count = conferences | size %}
+  <p>I have published <strong>{{ journal_count }}</strong> {% if journal_count == 1 %}article{% else %}articles{% endif %} in peer-reviewed journals and have <strong>{{ working_count }}</strong> working {% if working_count == 1 %}paper{% else %}papers{% endif %}.
+    I’m currently working on <strong>{{ progress_count }}</strong> research {% if progress_count == 1 %}project{% else %}projects{% endif %} and have presented my work at <strong>{{ conference_count }}</strong> {% if conference_count == 1 %}conference or workshop{% else %}conferences and workshops{% endif %}.</p>
+  <dl class="command-list research-commands">
+    <div><dt><code>research$journal</code></dt><dd>Journal articles</dd></div>
+    <div><dt><code>research$working</code></dt><dd>Working papers</dd></div>
+    <div><dt><code>research$progress</code></dt><dd>Work in progress</dd></div>
+    <div><dt><code>research$conferences</code></dt><dd>Conference and workshop presentations</dd></div>
+  </dl>
+  <p class="output-muted">Add an index to open a specific entry. Indexes start at <code>[0]</code>.</p>
+</template>
+
+{% assign research_categories = 'journal|working|progress|conferences' | split: '|' %}
+{% for category in research_categories %}
+  {% case category %}
+    {% when 'journal' %}{% assign items = journal %}
+    {% when 'working' %}{% assign items = working %}
+    {% when 'progress' %}{% assign items = progress %}
+    {% when 'conferences' %}{% assign items = conferences %}
+  {% endcase %}
+  {% assign list_command = category | prepend: 'research$' %}
+  <template id="output-{{ list_command }}" data-count="{{ items | size }}">
+    {% if items.size == 0 %}
+    <p>No entries yet.</p>
+    {% else %}
+    <ul class="result-list">
+      {% for item in items %}
+      <li>
+        <code>[{{ forloop.index0 }}]</code>
+        <div>
+          <h3>{{ item.title | escape }}</h3>
+          {% if item.authors %}<p>{{ item.authors | escape }}</p>{% endif %}
+          {% if item.outlet %}<p>{{ item.outlet | escape }}</p>{% endif %}
+          {% if item.event %}
+          <p>{% if item.event_url %}<a href="{{ item.event_url | escape }}" target="_blank" rel="noopener noreferrer">{{ item.event | escape }}</a>{% else %}{{ item.event | escape }}{% endif %} · {{ item.date | date: '%B %Y' }} · {{ item.location | escape }}</p>
+          {% endif %}
+          {% if item.presentation %}<p><a href="{{ item.presentation | relative_url }}" target="_blank" rel="noopener noreferrer">View presentation PDF</a></p>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="output-muted">Type <code>{{ list_command }}[0]</code> to open the first entry.</p>
+    {% endif %}
+  </template>
+  {% for item in items %}
+  <template id="output-{{ list_command }}[{{ forloop.index0 }}]">
+    <h2>{{ item.title | escape }}</h2>
+    {% if item.authors %}<p>Authors: {{ item.authors | escape }}</p>{% endif %}
+    {% if item.event %}
+    <p>{% if item.event_url %}<a href="{{ item.event_url | escape }}" target="_blank" rel="noopener noreferrer">{{ item.event | escape }}</a>{% else %}{{ item.event | escape }}{% endif %}<br>{{ item.type | escape }} · {{ item.date | date: '%B %Y' }} · {{ item.location | escape }}</p>
+    {% if item.presentation %}<p><a href="{{ item.presentation | relative_url }}" target="_blank" rel="noopener noreferrer">View presentation PDF</a></p>{% endif %}
+    {% elsif category == 'progress' %}
+    <p>Status: Work in progress.</p>
+    {% if item.description %}{{ item.description | markdownify }}{% endif %}
+    {% else %}
+    {{ item.content | markdownify }}
+    {% if item.link %}<p><a href="{{ item.link | escape }}" target="_blank" rel="noopener noreferrer">Direct link</a></p>{% endif %}
+    {% endif %}
+  </template>
+  {% endfor %}
+{% endfor %}
+
+<template id="output-teaching">
+  {% assign courses = site.teaching | sort: 'date' | reverse %}
+  {% for course in courses %}
+  <div class="teaching-entry">
+    <h3><a href="{{ course.url | relative_url }}" target="_blank" rel="noopener noreferrer">{{ course.title | escape }}</a></h3>
+    <p>{{ course.type | escape }}, <em>{{ course.venue | escape }}</em>, {{ course.date | date: '%Y' }}</p>
+    {{ course.excerpt | markdownify }}
+  </div>
+  {% endfor %}
+</template>
+
+<template id="output-contact">
+  <p><a href="mailto:{{ author.email | escape }}">{{ author.email | escape }}</a></p>
+  <p>{{ author.institution | escape }}<br>{{ author.location | escape }}</p>
+</template>
+
+<template id="output-cv">
+  <p><a href="{{ cv_url }}" target="_blank" rel="noopener noreferrer">Open CV (PDF)</a></p>
+</template>

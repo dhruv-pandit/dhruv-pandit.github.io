@@ -1,9 +1,10 @@
 ---
 layout: archive
 title: "CV"
-permalink: /cv/
+permalink: /old/cv/
 author_profile: true
 redirect_from:
+  - /cv/
   - /resume
 ---
 
