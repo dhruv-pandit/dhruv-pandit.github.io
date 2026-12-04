@@ -32,6 +32,11 @@
   let historyIndex = 0;
   let draft = '';
 
+  function looksLikeArithmetic(command) {
+    const expression = command.replace(/(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?/gi, '0');
+    return /^[0\s()+*/%^×÷−=-]+$/.test(expression) && /[0+*/%^×÷−-]/.test(expression);
+  }
+
   function findOutput(command) {
     if (command === 'describe') command = 'about';
     if (command === 'conferences' || command === 'talks') {
@@ -78,7 +83,9 @@
     echo.textContent = `> ${typed}`;
     entry.append(echo);
 
-    const output = findOutput(command);
+    const output = looksLikeArithmetic(typed)
+      ? 'It looks like you’re trying to do arithmetic on my personal website. Might I suggest giving Python or R a turn in your terminal?'
+      : findOutput(command);
     if (typeof output === 'string') {
       const error = document.createElement('p');
       error.className = 'console-error';
